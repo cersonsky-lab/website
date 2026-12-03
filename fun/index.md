@@ -6,7 +6,30 @@ This page is a summary of our work-life balance where we engage in shenanigans a
 
 # **2026**
 
-### The undergraduates presented their research at the Spring 2026 CBE Undergraduate Research Poster Session - Featuring Chance Wall, Sriman Nedunuri, James Yeom, and Caleb Youngwerth!
+### In celebration of Rosy receiving the DOE early career award, the group went to celebrate at the Turkish Kitchen! (November 2026)
+<img src="./imgs/2026_DOE/doe.jpg" style="max-height: 250px">
+<img src="./imgs/2026_DOE/doe_silly.jpg" style="max-height: 250px">
+
+### Hwigwang ran his first marathon - the Madison marathon - and had a time of 3:36:43! (November 2026)
+<img src="./imgs/2026_Hwigwang_Marathon/running.jpg" style="max-height: 250px">
+<img src="./imgs/2026_Hwigwang_Marathon/running.gif" style="max-height: 250px">
+<img src="./imgs/2026_Hwigwang_Marathon/post_marathon.jpg" style="max-height: 250px">
+
+### The group visited Blue Mound State Park for a hike, which was followed by a birthday party for Max at La Taguara! (October 2026)
+<img src="./imgs/2026_Hike_BlueMound/20261010_090202.jpg" style="max-height: 250px">
+<img src="./imgs/2026_Hike_BlueMound/20261010_090543.jpg" style="max-height: 250px">
+<img src="./imgs/2026_Hike_BlueMound/20261010_093027.jpg" style="max-height: 250px">
+<img src="./imgs/2026_Hike_BlueMound/hike_landscape.jpg" style="max-height: 250px">
+<img src="./imgs/2026_Hike_BlueMound/la_taguara.jpg" style="max-height: 250px">
+
+### The group attended the Midwest Thermodynamics and Statistical Mechanics conference at the University of Minnesota, featuring cards and a birtday party for Christian at A&W! (June 2026)
+<img src="./imgs/2026_MTSM_Minnesota/1000009815.jpg" style="max-height: 250px">
+<img src="./imgs/2026_MTSM_Minnesota/20260616_174647.jpg" style="max-height: 250px">
+<img src="./imgs/2026_MTSM_Minnesota/IMG_0425.jpg" style="max-height: 250px">
+<img src="./imgs/2026_MTSM_Minnesota/IMG_0433.jpg" style="max-height: 250px">
+<img src="./imgs/2026_MTSM_Minnesota/IMG_1982.jpg" style="max-height: 250px">
+
+### The undergraduates presented their research at the Spring 2026 CBE Undergraduate Research Poster Session - Featuring Chance Wall, Sriman Nedunuri, James Yeom, and Caleb Youngwerth! (May 2026)
 <img src="./imgs/2026_PosterSessionsSpring/PXL_20260427_212317676.jpg" style="max-height: 250px">
 <img src="./imgs/2026_PosterSessionsSpring/PXL_20260427_212332016.jpg" style="max-height: 250px">
 <img src="./imgs/2026_PosterSessionsSpring/PXL_20260427_212344908.jpg" style="max-height: 250px">
