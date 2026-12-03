@@ -22,7 +22,7 @@ This page is a summary of our work-life balance where we engage in shenanigans a
 <img src="./imgs/2026_Hike_BlueMound/hike_landscape.jpg" style="max-height: 250px">
 <img src="./imgs/2026_Hike_BlueMound/la_taguara.jpg" style="max-height: 250px">
 
-### The group attended the Midwest Thermodynamics and Statistical Mechanics conference at the University of Minnesota, featuring cards and a birtday party for Christian at A&W! (June 2026)
+### The group attended the Midwest Thermodynamics and Statistical Mechanics conference at the University of Minnesota, featuring cards and a birthday party for Christian at A&W! (June 2026)
 <img src="./imgs/2026_MTSM_Minnesota/1000009815.jpg" style="max-height: 250px">
 <img src="./imgs/2026_MTSM_Minnesota/20260616_174647.jpg" style="max-height: 250px">
 <img src="./imgs/2026_MTSM_Minnesota/IMG_0425.jpg" style="max-height: 250px">
