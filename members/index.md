@@ -129,22 +129,10 @@ li {
 
 <div class="profile-container">
 <div class="profile">
-<a href="{{ site.baseurl }}/members/zachary_amsterdam"><img src="{{ site.baseurl }}/assets/img/zachary_amsterdam.png" style="width:200px; height:200px; object-fit:cover;"></a><br><a href="{{ site.baseurl }}/members/zachary_amsterdam">Zachary Amsterdam</a>
-</div>
-<div class="profile">
-<a href="{{ site.baseurl }}/members/tejas_dahiya"><img src="{{ site.baseurl }}/assets/img/tejas_dahiya.png" style="width:200px; height:200px; object-fit:cover;"></a><br><a href="{{ site.baseurl }}/members/tejas_dahiya">Tejas Dahiya</a>
-</div>
-<div class="profile">
-<a href="{{ site.baseurl }}/members/natalie_hooven"><img src="{{ site.baseurl }}/assets/img/natalie_hooven.png" style="width:200px; height:200px; object-fit:cover;"></a><br><a href="{{ site.baseurl }}/members/natalie_hooven">Natalie Hooven</a>
-</div>
-<div class="profile">
 <a href="{{ site.baseurl }}/members/sriman_nedunuri"><img src="{{ site.baseurl }}/assets/img/sriman_nedunuri.png" style="width:200px; height:200px; object-fit:cover;"></a><br><a href="{{ site.baseurl }}/members/sriman_nedunuri">Sriman Nedunuri</a>
 </div>
 <div class="profile">
 <a href="{{ site.baseurl }}/members/lucas_ortengren"><img src="{{ site.baseurl }}/assets/img/lucas_ortengren.png" style="width:200px; height:200px; object-fit:cover;"></a><br><a href="{{ site.baseurl }}/members/lucas_ortengren">Lucas Ortengren</a>
-</div>
-<div class="profile">
-<a href="{{ site.baseurl }}/members/matthew_reuteman"><img src="{{ site.baseurl }}/assets/img/matthew_reuteman.png" style="width:200px; height:200px; object-fit:cover;"></a><br><a href="{{ site.baseurl }}/members/matthew_reuteman">Matthew Reuteman</a>
 </div>
 <div class="profile">
 <a href="{{ site.baseurl }}/members/mohor_sarkar"><img src="{{ site.baseurl }}/assets/img/mohor_sarkar.jpg" style="width:200px; height:200px; object-fit:cover;"></a><br><a href="{{ site.baseurl }}/members/mohor_sarkar">Mohor Sarkar</a>
@@ -154,9 +142,6 @@ li {
 </div>
 <div class="profile">
 <a href="{{ site.baseurl }}/members/james_yeom"><img src="{{ site.baseurl }}/assets/img/james_yeom.png" style="width:200px; height:200px; object-fit:cover;"></a><br><a href="{{ site.baseurl }}/members/james_yeom">James Yeom</a>
-</div>
-<div class="profile">
-<a href="{{ site.baseurl }}/members/caleb_youngwerth"><img src="{{ site.baseurl }}/assets/img/caleb_youngwerth.jpg" style="width:200px; height:200px; object-fit:cover;"></a><br><a href="{{ site.baseurl }}/members/caleb_youngwerth">Caleb Youngwerth</a>
 </div>
 </div>
 
@@ -191,11 +176,14 @@ li {
 	<li>Saswat Kumar Nayak (MS)</li>
 	<li>Yong-Cheol Cho</li>
 	<li>Anna Claire Crowley</li>
-	<li>Seonwoo Hwang</li>
 	<li>Seungmin Henry Lee</li>
 	<li>Tryston McCaskill</li>
-	<li>Simon Hjaltason</li>
 	<li>Rhushil Vasavada</li>
+	<li>Tejas Dahiya</li>
+	<li>Natalie Hooven</li>
+	<li>Matthew Reuteman</li>
+	<li>Caleb Youngwerth</li>
+	<li>Zachary Amsterdam</li>
 </ul>
 </div>
 

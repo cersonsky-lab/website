@@ -15,16 +15,11 @@ graduate researchers
  - Laura Orland 
 
 undergraduate researchers
- - Zachary Amsterdam
- - Tejas Dahiya 
- - Natalie Hooven
  - Sriman Nedunuri
  - Lucas Ortengren
- - Matthew Reuteman
  - Mohor Sarkar
  - Chance Wall
  - James Yeom
- - Caleb Youngwerth
 
 visitors and collaborators
  - Lisa Je
@@ -35,11 +30,14 @@ alumni
  - Saswat Kumar Nayak (MS)
  - Yong-Cheol Cho
  - Anna Claire Crowley
- - Seonwoo Hwang
  - Seungmin Henry Lee
  - Tryston McCaskill
- - Simon Hjaltason
  - Rhushil Vasavada
+ - Tejas Dahiya
+ - Natalie Hooven
+ - Matthew Reuteman
+ - Caleb Youngwerth
+ - Zachary Amsterdam
 
 end
 
