@@ -44,6 +44,8 @@ layout: default
 <!-- Replace `Example Student` with your name and include your start date-->
 # **Jordan Loeffler (2025 - present)**
 
+{% include contact.html email="jcloeffler2@wisc.edu" linkedin="https://www.linkedin.com/in/jcloeffler/" %}
+
 <!-- Choose your title -- feel free to be professionally silly -->
 **Role in the Cersonsky Lab**\
 Graduate Student Researcher

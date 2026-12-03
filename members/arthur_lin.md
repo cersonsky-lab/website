@@ -44,6 +44,8 @@ layout: default
 <!-- Replace `Example Student` with your name and include your start date-->
 # **Arthur Lin (2023 - present)**
 
+{% include contact.html email="alin62@wisc.edu" linkedin="https://www.linkedin.com/in/arthurlin2020/" %}
+
 <!-- Choose your title -- feel free to be professionally silly -->
 **Role in the Cersonsky Lab**\
 Graduate Student Researcher, Lab Safety Officer
