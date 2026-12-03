@@ -2,21 +2,24 @@ principal investigator
 Rose (Rosy) Cersonsky
 
 postdoctoral researchers
+ - Barnabas Agbodekhe
 
 graduate researchers
  - Charles Carroll
+ - Max Depperschmidt
  - Ethan Deutsch
  - Christian Jorgensen
  - Hwigwang Lim
- - Arthur Lin 
+ - Arthur Lin
+ - Jordan Loeffler
+ - Laura Orland 
 
 undergraduate researchers
- - Zachary Amsterdam
- - Tejas Dahiya 
- - Natalie Hooven
+ - Sriman Nedunuri
  - Lucas Ortengren
- - Matthew Reuteman
- - Caleb Youngwerth
+ - Mohor Sarkar
+ - Chance Wall
+ - James Yeom
 
 visitors and collaborators
  - Lisa Je
@@ -27,10 +30,14 @@ alumni
  - Saswat Kumar Nayak (MS)
  - Yong-Cheol Cho
  - Anna Claire Crowley
- - Seonwoo Hwang
  - Seungmin Henry Lee
  - Tryston McCaskill
- - Simon Hjaltason
  - Rhushil Vasavada
+ - Tejas Dahiya
+ - Natalie Hooven
+ - Matthew Reuteman
+ - Caleb Youngwerth
+ - Zachary Amsterdam
 
 end
+
