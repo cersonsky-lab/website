@@ -44,6 +44,8 @@ layout: default
 <!-- Replace `Example Student` with your name and include your start date-->
 # **Charles Carroll (2023 - present)**
 
+{% include contact.html email="chcarroll@wisc.edu" linkedin="https://www.linkedin.com/in/charles-h-carroll/" %}
+
 <!-- Choose your title -- feel free to be professionally silly -->
 **Role in the Cersonsky Lab**\
 Graduate Student Researcher.

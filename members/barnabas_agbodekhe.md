@@ -44,6 +44,8 @@ layout: default
 <!-- Replace `Example Student` with your name and include your start date-->
 # **Barnabas Agbodekhe (2026 - present)**
 
+{% include contact.html email="agbokekhe@wisc.edu" linkedin="https://www.linkedin.com/in/barnabas-agbodekhe-207a8394/" %}
+
 <!-- Choose your title -- feel free to be professionally silly -->
 **Role in the Cersonsky Lab**\
 Postdoctoral Researcher

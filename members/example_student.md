@@ -44,6 +44,13 @@ layout: default
 <!-- Replace `Example Student` with your name and include your start date-->
 # **Example Student (2023 - present)**
 
+<!-- Add your contact info if you'd like. This shows up under your name as: email | LinkedIn logo
+     * email: your @wisc.edu email address
+     * linkedin: the full URL of your LinkedIn profile
+     Leave out email="..." or linkedin="..." to hide that item,
+     or delete this whole line to show no contact info. -->
+{% include contact.html email="example.student@wisc.edu" linkedin="https://www.linkedin.com/in/your-profile/" %}
+
 <!-- Choose your title -- feel free to be professionally silly -->
 **Role in the Cersonsky Lab**\
 I am here until we add real people to the website.

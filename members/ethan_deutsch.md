@@ -45,6 +45,8 @@ layout: default
 # **Ethan Deutsch (2024 - present)**
 Co-Advised with [Victor Zavala](https://zavalab.engr.wisc.edu/)
 
+{% include contact.html email="egdeutsch@wisc.edu" linkedin="https://www.linkedin.com/in/ethan-deutsch-157984162/" %}
+
 <!-- Choose your title -- feel free to be professionally silly -->
 **Role in the Cersonsky Lab**\
 Graduate Student Researcher
