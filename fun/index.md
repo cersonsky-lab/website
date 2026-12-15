@@ -6,6 +6,19 @@ This page is a summary of our work-life balance where we engage in shenanigans a
 
 # **2026**
 
+### The lab had its annual Christmas holiday bake-off, with Barnabas taking first place with Jollof rice! (December 2026)
+<img src="./imgs/2026_BakeOff/Picture1%20(1).png" style="max-height: 250px">
+<img src="./imgs/2026_BakeOff/1000050231.jpg" style="max-height: 250px">
+<img src="./imgs/2026_BakeOff/1000050233.jpg" style="max-height: 250px">
+<img src="./imgs/2026_BakeOff/1000050235.jpg" style="max-height: 250px">
+<img src="./imgs/2026_BakeOff/1000050253.jpg" style="max-height: 250px">
+
+### The undergraduates presented their research at the Fall 2026 CBE Undergraduate Research Poster Session - featuring James Yeom and Mohor Sarkar! (December 2026)
+<img src="./imgs/2026_PosterSessionsFall/1000050091.jpg" style="max-height: 250px">
+<img src="./imgs/2026_PosterSessionsFall/PXL_20261209_220809467.jpg" style="max-height: 250px">
+<img src="./imgs/2026_PosterSessionsFall/IMG_2605.png" style="max-height: 250px">
+<img src="./imgs/2026_PosterSessionsFall/PXL_20261209_220354150.jpg" style="max-height: 250px">
+
 ### In celebration of Rosy receiving the DOE early career award, the group went to celebrate at the Turkish Kitchen! (November 2026)
 <img src="./imgs/2026_DOE/doe.jpg" style="max-height: 250px">
 <img src="./imgs/2026_DOE/doe_silly.jpg" style="max-height: 250px">
