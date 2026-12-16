@@ -8,6 +8,7 @@ graduate researchers
  - Charles Carroll
  - Max Depperschmidt
  - Ethan Deutsch
+ - Simon Hjaltason
  - Christian Jorgensen
  - Hwigwang Lim
  - Arthur Lin
