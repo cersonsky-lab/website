@@ -104,6 +104,9 @@ li {
 <a href="{{ site.baseurl }}/members/ethan_deutsch"><img src="{{ site.baseurl }}/assets/img/ethan_deutsch.png" style="width:200px; height:200px; object-fit:cover;"></a><br><a href="{{ site.baseurl }}/members/ethan_deutsch">Ethan Deutsch</a>
 </div>
 <div class="profile">
+<a href="{{ site.baseurl }}/members/simon_hjaltason"><img src="{{ site.baseurl }}/assets/img/simon_hjaltason.jpg" style="width:200px; height:200px; object-fit:cover;"></a><br><a href="{{ site.baseurl }}/members/simon_hjaltason">Simon Hjaltason</a>
+</div>
+<div class="profile">
 <a href="{{ site.baseurl }}/members/christian_jorgensen"><img src="{{ site.baseurl }}/assets/img/christian_jorgensen.png" style="width:200px; height:200px; object-fit:cover;"></a><br><a href="{{ site.baseurl }}/members/christian_jorgensen">Christian Jorgensen</a>
 </div>
 <div class="profile">
